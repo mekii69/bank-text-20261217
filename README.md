@@ -1,7 +1,11 @@
 # 2 A.M. Bank Text
 
-Entry for the make.fun competition "2 A.M. Bank Text: One Liner"
-(u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98).
+![make.fun](https://make.fun/badge/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98.svg)
+![rank](https://make.fun/badge/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98/mekii69/bank-text-20261217/rank.svg)
+![reward](https://make.fun/badge/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98/mekii69/bank-text-20261217/reward.svg)
+
+Entry for the make.fun competition "2 A.M. Bank Text: One Liner":
+https://make.fun/bounty/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98
 
 `main.py` writes the one-line bank-account text message to
 `/output/entry.txt` (UTF-8, under 180 characters):
